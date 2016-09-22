@@ -17,6 +17,6 @@ INSERT INTO org VALUES('Gail','Cindy');
 ```
 The relationship between the records can now easily be viewed with the tree-structure viewer:
 
-![An image showing the above database in the tree-structure viewer.](wiki/images/treestruc_example.PNG)
-
+![1An image showing the above database in the tree-structure viewer.](wiki/images/treestruc_example.PNG)
+![2An image showing the above database in the tree-structure viewer.](blob/master/images/treestruc_example.PNG)
 Welcome to the sqlitebrowser wiki!
