@@ -16,4 +16,6 @@ INSERT INTO org VALUES('Fred','Cindy');
 INSERT INTO org VALUES('Gail','Cindy');
 ```
 
+![The above database in the tree-structure viewer.](/images/treestruc_example.png)
+
 Welcome to the sqlitebrowser wiki!
