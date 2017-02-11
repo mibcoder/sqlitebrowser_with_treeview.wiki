@@ -19,4 +19,6 @@ The relationship between the records can now easily be viewed with the tree-stru
 
 ![3An image showing the above database in the tree-structure viewer.](blob/master/images/treestruc_example.PNG?raw=true)
 
-![3An image showing the above database in the tree-structure viewer.](blob/master/images/last_insert_rowid.png?raw=true)
+Additionally, the last inserted rowid is displayed on the SQL page, if an insert statement has been executed:
+
+![3An image showing the display of the last inserted rowid.](blob/master/images/last_insert_rowid.png?raw=true)
