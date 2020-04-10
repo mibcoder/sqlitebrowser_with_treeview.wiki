@@ -22,3 +22,7 @@ The relationship between the records can now easily be viewed with the tree-stru
 Additionally, the last inserted rowid is displayed on the SQL page, if an insert statement has been executed:
 
 ![3An image showing the display of the last inserted rowid.](blob/master/images/last_insert_rowid.png?raw=true)
+
+
+
+![](images/treestruc_example.PNG)
